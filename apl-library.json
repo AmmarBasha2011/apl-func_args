@@ -1,0 +1,20 @@
+{
+  "name": "func_args",
+  "package": "func_args",
+  "version": "1.0.0",
+  "title": "مكتبة func_args — مكتبة func_args للغة APL للغة APL",
+  "description": "مكتبة func_args للغة APL. كلمات عربية للغة APL تلف حزمة func_args.",
+  "entry": "func_args_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "func_args"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "func_args"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-func_args"
+}
