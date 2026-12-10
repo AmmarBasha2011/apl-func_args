@@ -3,7 +3,7 @@
  "package": "func_args",
  "version": "1.0.0",
  "title": "مكتبة func_args للغة APL",
- "description": "مكتبة func_args للغة APL. كلمات عربية للغة APL تلف حزمة func_args.",
+ "description": "تغليف الدوال بمعالجة وسائط محسّنة بأسماء عربية: فحص الوسائط المطلوبة وتحضيرها.",
  "entry": "func_args_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
